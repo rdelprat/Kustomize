@@ -19,7 +19,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: springboot
-          image: ghcr.io/rdelprat/spring-petclinic:4.0.1-SNAPSHOT
+          image: spring-petclinic:4.0.0-SNAPSHOT
           startupProbe:
             httpGet:
               path: /actuator/health/readiness
